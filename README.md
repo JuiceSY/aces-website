@@ -21,13 +21,13 @@ A full-stack web application developed for the DLSL Association of Computer Engi
 <p align="center">
 <b>The Public Landing Page:</b> <br/>
 Visitors are greeted with the organization's mission, recent news, and quick navigation.<br/>
-<img src="assets/home_page.jpg" height="80%" width="80%" alt="ACES Home Page"/>
+<img src="assets/home_page.png" height="80%" width="80%" alt="ACES Home Page"/>
 <br />
 <br />
 
 <b>News & Articles:</b> <br/>
 Students can read detailed featured articles and partnership announcements.<br/>
-<img src="assets/article_component.jpg" height="80%" width="80%" alt="News Article Component"/>
+<img src="assets/article_component.png" height="80%" width="80%" alt="News Article Component"/>
 <br />
 <br />
 
