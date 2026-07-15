@@ -1,52 +1,69 @@
-# Project Name 
+# ACES Organization Website & Admin Portal
 
-> A brief, 1-2 sentence description of what this project is and what problem it solves. 
+<h2>Description</h2>
 
-## 🚀 Features
-* **Feature 1:** Describe a core mechanic, algorithm, or hardware capability.
-* **Feature 2:** Mention any specific optimizations or logic flows.
-* **Feature 3:** Highlight a specific integration or UI element.
+A full-stack web application developed for the DLSL Association of Computer Engineering Students (ACES). This platform serves two main purposes: providing a modern, public-facing website for students to stay updated on organization news, merchandise, and events, and providing a secure, internal Admin Dashboard for organization officers to manage content and track event analytics. 
+<br />
 
-## 🛠️ Built With
-* [Language/Framework 1] (e.g., C++, Python, C#)
-* [Hardware/Tool 2] (e.g., ESP32, Siemens TIA Portal, Unity)
-* [Component 3] (e.g., Buck converters, specific sensors)
+<h2>Features</h2>
+
+
+<h2>Languages and Utilities Used</h2>
+
+- <b>React</b> 
+- <b>TypeScript</b>
+- <b>Vite</b>
+- <b>Tailwind CSS</b> (shadcn/ui)
+- <b>Supabase</b> (Backend/Database)
+
+<h2>Program walk-through:</h2>
 
 <p align="center">
-Launch the utility: <br/>
-<img src="https://i.imgur.com/62TgaWL.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<b>The Public Landing Page:</b> <br/>
+Visitors are greeted with the organization's mission, recent news, and quick navigation.<br/>
+<img src="assets/home_page.jpg" height="80%" width="80%" alt="ACES Home Page"/>
 <br />
 <br />
-Select the disk:  <br/>
-<img src="https://i.imgur.com/tcTyMUE.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-<br />
-<br />
-Enter the number of passes: <br/>
-<img src="https://i.imgur.com/nCIbXbg.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-<br />
-<br />
-Confirm your selection:  <br/>
-<img src="https://i.imgur.com/cdFHBiU.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-<br />
-<br />
-Wait for process to complete (may take some time):  <br/>
-<img src="https://i.imgur.com/JL945Ga.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-<br />
-<br />
-Sanitization complete:  <br/>
-<img src="https://i.imgur.com/K71yaM2.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-<br />
-<br />
-Observe the wiped disk:  <br/>
-<img src="https://i.imgur.com/AeZkvFQ.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-</p>
 
-<!--
- ```diff
-- text in red
-+ text in green
-! text in orange
-# text in gray
-@@ text in purple (and bold)@@
-```
---!>
+<b>News & Articles:</b> <br/>
+Students can read detailed featured articles and partnership announcements.<br/>
+<img src="assets/article_component.jpg" height="80%" width="80%" alt="News Article Component"/>
+<br />
+<br />
+
+<b>Event Registration:</b> <br/>
+Users can view upcoming events, check the current venue and capacity, and register as participants.<br/>
+<img src="assets/event_component.png" height="80%" width="80%" alt="Event Component"/>
+<br />
+<br />
+
+<b>Contact Form:</b> <br/>
+A clean interface for students or partners to reach out to the organization directly.<br/>
+<img src="assets/contact_page.png" height="80%" width="80%" alt="Contact Page"/>
+<br />
+<br />
+
+<b>Secure Admin Access:</b> <br/>
+A protected login gateway restricting access to organization officers and administrators.<br/>
+<img src="assets/admin_page.png" height="80%" width="80%" alt="Admin Login"/>
+<br />
+<br />
+
+<b>Admin Dashboard (Content Management):</b> <br/>
+Admins can oversee all active news posts and events, with the ability to edit, delete, or create new ones.<br/>
+<img src="assets/article_dashboard.png" height="80%" width="80%" alt="Admin Dashboard News"/>
+<br />
+<br />
+
+<b>Dynamic Content Creation:</b> <br/>
+Modals allow admins to easily publish rich-text articles or schedule new events without touching the code.<br/>
+<img src="assets/edit_article.png" height="80%" width="80%" alt="Edit Article Modal"/>
+<br/>
+<img src="assets/edit_event.png" height="80%" width="80%" alt="Edit Event Modal"/>
+<br />
+<br />
+
+<b>Event Analytics & Tracking:</b> <br/>
+A built-in statistics engine tracks total registrations, capacity limits, and demographic breakdowns (Year Level, Course, Section) of the attendees.<br/>
+<img src="assets/event_analytics.png" height="80%" width="80%" alt="Event Analytics Dashboard"/>
+</p>
